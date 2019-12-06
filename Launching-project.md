@@ -16,4 +16,5 @@
 
 4. Go to localhost:44349/[name of controller], use Postman or your client application to use server.
 
+### Non localhost deployment
 Check Azure Deployment page (coming soon...) if you need a deployment instruction.
