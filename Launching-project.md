@@ -15,3 +15,5 @@
 ![Launch](https://i.ibb.co/9H5k00v/3.png)
 
 4. Go to localhost:44349/[name of controller], use Postman or your client application to use server.
+
+Check Azure Deployment page (coming soon...) if you need a deployment instruction.
