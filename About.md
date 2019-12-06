@@ -2,8 +2,8 @@
 
 ### Main idea 
 The main idea is creating the server for Students' library website with the following functionality.
-### Development
-Oleksandr Bolshoi
+### Development team
+* Oleksandr Bolshoi
 ### Basic functional requirements
 * Managing library users
 * Managing literature list of the library
