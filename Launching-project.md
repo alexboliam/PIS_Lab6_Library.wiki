@@ -4,4 +4,14 @@
 ### How to launch project on localhost
 1. Clone or download project to your computer. 
 
-![](https://i.ibb.co/9Gkv1MQ/1.png)
+![Clone or download](https://i.ibb.co/9Gkv1MQ/1.png)
+
+2. Open .sln file in project's folder via Visual Studio
+
+![Open .sln](https://i.ibb.co/Z6Sq5XZ/2.png)
+
+3. Make sure PL is set as startup project and press launch "IIS Express" button, or just press F5
+
+![Launch](https://i.ibb.co/9H5k00v/3.png)
+
+4. Go to localhost:44349/[name of controller], use Postman or your client application to use server.
