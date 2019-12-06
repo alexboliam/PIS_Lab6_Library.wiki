@@ -2,7 +2,7 @@
 
 ### Main idea 
 The main idea is creating the server for Students' library website that includes accounting of library cards.
-### Basic functional requirements:
+### Basic functional requirements
 * Managing library users
 * Managing literature list of the library
 * Managing usage of literature
