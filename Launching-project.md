@@ -1,6 +1,9 @@
 ### System & software requirements
 * Visual Studio 2017 or later
 * .NET Core SDK 3.0 or later
+
+### Non localhost deployment
+Check Azure Deployment page (coming soon...) if you need a deployment instruction.
 ### How to launch project on localhost
 1. Clone or download project to your computer. 
 
@@ -16,5 +19,3 @@
 
 4. Go to localhost:44349/[name of controller], use Postman or your client application to use server.
 
-### Non localhost deployment
-Check Azure Deployment page (coming soon...) if you need a deployment instruction.
