@@ -1,0 +1,14 @@
+## Students' library PIS project
+
+### Main idea 
+The main idea is creating the server for Students' library website that includes accounting of library cards.
+### Basic functional requirements:
+* Managing library users
+* Managing literature list of the library
+* Managing usage of literature
+* Ability to search for literature or users
+### Structure requirements
+Server implements 3-tier architecture:
+1. Data access layer (DAL) - accessing data from database
+2. Business logic layer (BLL) - main business functionality
+3. Presentation layer (PL) - web api project, server's outer access point
