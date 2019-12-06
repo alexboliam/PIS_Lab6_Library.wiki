@@ -1,7 +1,7 @@
 ## Students' library PIS project
 
 ### Main idea 
-The main idea is creating the server for Students' library website that includes accounting of library cards.
+The main idea is creating the server for Students' library website with the following functionality.
 ### Basic functional requirements
 * Managing library users
 * Managing literature list of the library
