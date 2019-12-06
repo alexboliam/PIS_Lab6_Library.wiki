@@ -2,12 +2,14 @@
 
 ### Main idea 
 The main idea is creating the server for Students' library website with the following functionality.
+### Development
+Oleksandr Bolshoi
 ### Basic functional requirements
 * Managing library users
 * Managing literature list of the library
 * Managing usage of literature
 * Ability to search for literature or users
-### Structure requirements
+### Server structure
 Server implements 3-tier architecture:
 1. Data access layer (DAL) - accessing data from database
 2. Business logic layer (BLL) - main business functionality
