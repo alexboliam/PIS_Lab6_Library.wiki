@@ -19,3 +19,4 @@ Check Azure Deployment page (coming soon...) if you need a deployment instructio
 
 4. Go to localhost:44349/[name of controller], use Postman or your client application to use server.
 
+* [About](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
