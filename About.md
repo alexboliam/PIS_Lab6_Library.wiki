@@ -24,4 +24,4 @@ Server implements 3-tier architecture:
 3. Presentation layer (PL) - web api project, server's outer access point
 
 
-* [About](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
+* [How to launch server](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
