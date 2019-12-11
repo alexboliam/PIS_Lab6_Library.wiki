@@ -1,9 +1,11 @@
 ### System & software requirements
 * Visual Studio 2017 or later
 * .NET Core SDK 3.0 or later
-
+***
 ### Non localhost deployment
-Check Azure Deployment page (coming soon...) if you need a deployment instruction.
+Check Azure Deployment page if you need a deployment instruction:
+* [Azure deploying](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Azure-deploying)
+***
 ### How to launch project on localhost
 1. Clone or download project to your computer. 
 
@@ -19,4 +21,8 @@ Check Azure Deployment page (coming soon...) if you need a deployment instructio
 
 4. Go to localhost:44349/[name of controller], use Postman or your client application to use server.
 
+***
+### Navigation
 * [About](https://github.com/alexboliam/PIS_Lab6_Library/wiki/About)
+* [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
+* [Azure deploying](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Azure-deploying)
