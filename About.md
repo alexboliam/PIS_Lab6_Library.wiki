@@ -1,5 +1,5 @@
 ## Students' library PIS project
-
+![Logo](https://i.ibb.co/Bw7vddN/logo-lab6.png)
 ### Main idea 
 The main idea is creating the server for Students' library website with the following functionality.
 ### Development team
