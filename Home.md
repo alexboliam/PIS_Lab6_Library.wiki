@@ -34,3 +34,4 @@ Server implements 3-tier architecture:
 ### Navigation
 * [How to launch server](https://github.com/alexboliam/PIS_Lab6_Library/wiki/How-to-lauch-project)
 * [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
+* [Azure deploying](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Azure-deploying)
