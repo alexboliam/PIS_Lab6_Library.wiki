@@ -4,6 +4,8 @@
 The main idea is creating the server for Students' library website with the following functionality.
 ### Development team
 * Oleksandr Bolshoi
+### How to launch server
+* * [How to launch server instructions](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
 ### User case diagram
 Ukrainian and English versions can be found here:
 * [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
