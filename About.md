@@ -5,7 +5,9 @@ The main idea is creating the server for Students' library website with the foll
 ### Development team
 * Oleksandr Bolshoi
 ### User case diagram
-![Use case](https://i.ibb.co/0nJLHsF/use-case.png)
+Ukrainian and English versions can be found here:
+* [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
+
 ### Basic functional requirements
 * Managing library users
 * Managing literature list of the library
@@ -22,6 +24,6 @@ Server implements 3-tier architecture:
 1. Data access layer (DAL) - accessing data from database
 2. Business logic layer (BLL) - main business functionality
 3. Presentation layer (PL) - web api project, server's outer access point
-
-
+***
 * [How to launch server](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
+* [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
