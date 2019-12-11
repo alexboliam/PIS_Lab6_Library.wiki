@@ -27,9 +27,9 @@ _*[2] - return a book may mean to verify your returning a book to real library c
 ***
 ### Server structure
 Server implements 3-tier architecture:
-1. Data access layer (DAL) - accessing data from database
-2. Business logic layer (BLL) - main business functionality
-3. Presentation layer (PL) - web api project, server's outer access point
+* Data access layer (DAL) - accessing data from database
+* Business logic layer (BLL) - main business functionality
+* Presentation layer (PL) - web api project, server's outer access point
 ***
 ### Navigation
 * [How to launch server](https://github.com/alexboliam/PIS_Lab6_Library/wiki/How-to-lauch-project)
