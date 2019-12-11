@@ -22,3 +22,6 @@ Server implements 3-tier architecture:
 1. Data access layer (DAL) - accessing data from database
 2. Business logic layer (BLL) - main business functionality
 3. Presentation layer (PL) - web api project, server's outer access point
+
+
+* [About](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
