@@ -26,10 +26,7 @@ _*[1] - take a book may mean student to get a serial number which allows you to 
 _*[2] - return a book may mean to verify your returning a book to real library connected to this resource, moment you verify returning specifies date of returning a book in your library card_
 ***
 ### Project structure
-**Project implements 3-tier architecture:**
-* Client application based on React (coming later..)
-* Server application based on ASP.NET Core (structure below)
-* Local database on MS SQL Server 2017
+**Project implements Client-Server architecture**
 
 **Aplication server implements 3-layer architecture:**
 * Data access layer (DAL) - accessing data from database
