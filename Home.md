@@ -25,11 +25,26 @@ _*[1] - take a book may mean student to get a serial number which allows you to 
 
 _*[2] - return a book may mean to verify your returning a book to real library connected to this resource, moment you verify returning specifies date of returning a book in your library card_
 ***
-### Server structure
-Server implements 3-tier architecture:
+### Project structure
+**Project implements 3-tier architecture:**
+* Client application based on React (coming later..)
+* Server application based on ASP.NET Core (structure below)
+* Local database on MS SQL Server 2017
+
+**Aplication server implements 3-layer architecture:**
 * Data access layer (DAL) - accessing data from database
+    * Use MS SQL Server as database
+    * Use Entity Framework Core as ORM
+    * Implement Repository pattern for each entity from ORM
+    * Implement Unit of Work pattern to 'pack' all repositories together for more handy access from BLL
 * Business logic layer (BLL) - main business functionality
+    * Implement main buiseness logic services
+    * Use layer's own entity model to reduce cross-layer dependencies, models' map configuration is based in PL
+    * Use dependency injection in services to reduce cross-layer dependencies
 * Presentation layer (PL) - web api project, server's outer access point
+    * Implement main API with controllers
+    * Implement IoC containers, that configure dependecy injections on all lower layers
+    * Configure mapping profiles for all lower layers
 ***
 ### Navigation
 * [How to launch server](https://github.com/alexboliam/PIS_Lab6_Library/wiki/How-to-lauch-project)
