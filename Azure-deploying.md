@@ -1,4 +1,6 @@
 ## Azure deploying
+### Link
+[Link to deployed project](https://studentslibrarypis.azurewebsites.net)
 ### Requirements
 * You must have any type of Azure subscription
 ### Deploy instruction
