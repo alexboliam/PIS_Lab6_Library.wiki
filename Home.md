@@ -12,6 +12,7 @@ API description can be found here:
 ***
 ### Deployed project link
 [Deplyed application](https://studentslibrarypis.azurewebsites.net)
+***
 ### How to launch server
 * [How to launch server instructions](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
 ***
