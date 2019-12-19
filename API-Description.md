@@ -2,7 +2,7 @@
 API description is made with Swagger. 
 
 To discover Students' library API, follow link:
-* [API description link](http://localhost:50385/index.html)
+* [API description link](https://studentslibrarypis.azurewebsites.net/index.html)
 ### Screenshots of API description
 ![API](https://i.ibb.co/nMG7dzj/api.png)
 ### Navigation
