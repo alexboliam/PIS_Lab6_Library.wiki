@@ -1,4 +1,4 @@
-## Swagger UI API
+## Swagger UI API description
 API description is made with Swagger. 
 
 To discover Students' library API, follow link:
