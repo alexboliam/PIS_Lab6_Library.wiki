@@ -10,6 +10,8 @@ The main idea is creating the server for Students' library website with the foll
 API description can be found here:
 * [API](https://github.com/alexboliam/PIS_Lab6_Library/wiki/API-Description)
 ***
+### Deployed project link
+[Deplyed application](https://studentslibrarypis.azurewebsites.net)
 ### How to launch server
 * [How to launch server instructions](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
 ***
