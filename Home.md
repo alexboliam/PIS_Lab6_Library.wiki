@@ -18,7 +18,7 @@ API description can be found here:
 ***
 ### User case diagram
 Ukrainian and English versions can be found here:
-* [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
+* [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Use-case-diagrams)
 ***
 ### Basic functional requirements
 * Managing library users
