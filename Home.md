@@ -11,10 +11,11 @@ API description can be found here:
 * [API](https://github.com/alexboliam/PIS_Lab6_Library/wiki/API-Description)
 ***
 ### Deployed project link
+_currently offline_
 * [Deplyed application](https://studentslibrarypis.azurewebsites.net)
 ***
 ### How to launch server
-* [How to launch server instructions](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Launching-project)
+* [How to launch server instructions](https://github.com/alexboliam/PIS_Lab6_Library/wiki/How-to-lauch-project)
 ***
 ### User case diagram
 Ukrainian and English versions can be found here:
@@ -53,5 +54,5 @@ _*[2] - return a book may mean to verify your returning a book to real library c
 ### Navigation
 * [How to launch server](https://github.com/alexboliam/PIS_Lab6_Library/wiki/How-to-lauch-project)
 * [API](https://github.com/alexboliam/PIS_Lab6_Library/wiki/API-Description)
-* [Diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Diagrams)
+* [Use Case diagrams](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Use-case-diagrams)
 * [Azure deploying](https://github.com/alexboliam/PIS_Lab6_Library/wiki/Azure-deploying)
